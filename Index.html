@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Name | Sculptural Works</title>
+<style>
+    /* Global reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; background: #fff; color: #111; line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+
+    /* Header */
+    header { padding: 3rem 2rem; text-align: center; border-bottom: 1px solid #eee; }
+    header h1 { font-size: 2.5rem; font-weight: 700; letter-spacing: 1px; }
+    header p { font-size: 1rem; color: #555; margin-top: 0.5rem; }
+
+    /* Navigation */
+    nav { display: flex; justify-content: center; gap: 2rem; margin-top: 1rem; font-size: 0.95rem; text-transform: uppercase; }
+    nav a:hover { letter-spacing: 2px; transition: 0.3s; }
+
+    /* Gallery */
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; padding: 3rem 2rem; }
+    .gallery-item { position: relative; overflow: hidden; cursor: pointer; }
+    .gallery-item img { width: 100%; height: auto; display: block; transition: transform 0.5s ease; }
+    .gallery-item:hover img { transform: scale(1.05); }
+    .gallery-item .title { position: absolute; bottom: 1rem; left: 1rem; background: rgba(255,255,255,0.8); padding: 0.5rem 1rem; font-weight: 600; font-size: 0.95rem; }
+
+    /* Sections */
+    section { padding: 3rem 2rem; max-width: 900px; margin: 0 auto; }
+    section h2 { margin-bottom: 1rem; font-size: 1.75rem; }
+
+    /* Newsletter */
+    .newsletter { background: #f9f9f9; padding: 2rem; text-align: center; border-radius: 6px; margin-top: 2rem; }
+    .newsletter input[type="email"] { padding: 0.5rem 1rem; width: 250px; max-width: 80%; margin-right: 0.5rem; border: 1px solid #ccc; border-radius: 4px; }
+    .newsletter button { padding: 0.5rem 1rem; border: none; background: #111; color: #fff; border-radius: 4px; cursor: pointer; }
+    .newsletter button:hover { background: #333; transition: 0.3s; }
+
+    /* Footer */
+    footer { text-align: center; padding: 2rem; font-size: 0.85rem; color: #888; border-top: 1px solid #eee; }
+
+    /* Responsive typography */
+    @media (max-width: 600px) {
+        header h1 { font-size: 2rem; }
+        nav { flex-direction: column; gap: 1rem; }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Your Name</h1>
+    <p>Sculptural Works in Found & Ready-Made Objects</p>
+    <nav>
+        <a href="#works">Works</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="gallery" id="works">
+    <div class="gallery-item">
+        <img src="images/work1.jpg" alt="Work 1">
+        <div class="title">Work Title 1</div>
+    </div>
+    <div class="gallery-item">
+        <img src="images/work2.jpg" alt="Work 2">
+        <div class="title">Work Title 2</div>
+    </div>
+    <div class="gallery-item">
+        <img src="images/work3.jpg" alt="Work 3">
+        <div class="title">Work Title 3</div>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About</h2>
+    <p>Write your artist statement here — how your work uses contrast, materiality, and found objects to explore social inequality. Keep it concise and striking; remember, Robert Hughes would be scanning for conceptual clarity and tension in presentation.</p>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:yourname@email.com">yourname@email.com</a></p>
+    <p>Instagram / Social Media: @yourhandle</p>
+</section>
+
+<section class="newsletter">
+    <h2>Subscribe to My Newsletter</h2>
+    <p>Get updates on new works, exhibitions, and exclusive insights.</p>
+    <form action="#" method="post">
+        <input type="email" name="email" placeholder="Your email address" required>
+        <button type="submit">Subscribe</button>
+    </form>
+</section>
+
+<footer>
+    &copy; 2025 Your Name. All rights reserved.
+</footer>
+
+</body>
+</html>
